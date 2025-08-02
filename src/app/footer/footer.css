@@ -1,0 +1,19 @@
+.footer-icon {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-icon:hover {
+
+  color: #0d6efd !important; /* Bootstrap primary color */
+    transform: scale(1.2);
+}
+
+.navbar-gradient {
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+}
+
+.skills-section {
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+}
+
+

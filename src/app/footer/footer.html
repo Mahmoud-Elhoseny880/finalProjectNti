@@ -1,0 +1,31 @@
+<!-- <footer class="bg-dark text-white py-4 mt-auto"> -->
+
+<footer
+  [ngClass]="{
+    'navbar-gradient': router.url === '/Home' || router.url === '/',
+    'bg-dark': router.url === '/About' || router.url === '/Contact' || router.url ==='/Projects',
+    'skills-section': router.url === '/Skills' 
+  }"
+  class="text-white py-4"
+>
+  <div class="container text-center">
+    <h5 class="mb-3">Mahmoud Elhoseny</h5>
+
+    <div class="mb-3">
+      <a href="https://www.facebook.com/profile.php?id=100034955783824" target="_blank" class="text-white mx-2 footer-icon">
+        <i class="bi bi-facebook fs-4"></i>
+      </a>
+      <a href="https://www.instagram.com/mahmoud_elhoseny566/?__pwa=1" target="_blank" class="text-white mx-2 footer-icon">
+        <i class="bi bi-instagram fs-4"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/mahmoud-elhoseny-98583731b/" target="_blank" class="text-white mx-2 footer-icon ">
+        <i class="bi bi-linkedin fs-4"></i>
+      </a>
+      <a href="https://github.com/Mahmoud-Elhoseny880" target="_blank" class="text-white mx-2 footer-icon">
+        <i class="bi bi-github fs-4"></i>
+      </a>
+    </div>
+
+    <p class="mb-0">&copy; {{ currentYear }} Mahmoud Elhoseny. All rights reserved.</p>
+  </div>
+</footer>

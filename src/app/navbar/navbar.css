@@ -1,0 +1,43 @@
+/* أساسي لكل اللينكات */
+.navbar .custom-link {
+  color: white !important;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-left: 5px;
+  margin-right: 5px;
+  transition: all 0.3s ease-in-out;
+  position: relative;
+  font-size: 16px;
+}
+
+/* Hover Animation */
+.navbar .custom-link:hover {
+  color: #ffc107 !important;
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px); /* يرتفع شوية عند الـ Hover */
+  box-shadow: 0 4px 10px rgba(255, 193, 7, 0.2);
+}
+
+/* Active Link Styling */
+/* active-link styling */
+.active-link .nav-link {
+  color: #0d6efd !important; /* اللون الأزرق بتاع Bootstrap */
+  font-weight: bold;
+}
+
+
+/* Transition Smooth */
+.navbar .nav-link,
+.navbar .nav-link:focus,
+.navbar .nav-link:active {
+  outline: none;
+  text-decoration: none;
+}
+
+.navbar-gradient {
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+}
+
+.skills-section {
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+}

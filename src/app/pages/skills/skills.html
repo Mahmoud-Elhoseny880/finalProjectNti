@@ -1,0 +1,17 @@
+<section class="skills-section py-5">
+  <div class="container">
+    <h2 class="text-center mb-4 text-white fw-bold">My Skills</h2>
+    <p class="text-center text-white mb-5">
+      Here are some of the technologies and tools I work with:
+    </p>
+
+    <div class="row text-center g-4">
+      <div class="col-6 col-md-4 col-lg-3" *ngFor="let skill of skills">
+        <div class="skill-card d-flex flex-column justify-content-center align-items-center h-100">
+          <img [src]="skill.icon" [alt]="skill.name" width="60" height="60" class="mb-3" />
+          <h6 class="fw-semibold">{{ skill.name }}</h6>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

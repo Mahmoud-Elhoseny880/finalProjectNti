@@ -1,0 +1,27 @@
+<section class="projects-section py-5 bg-dark text-white">
+  <div class="container">
+   <p class="lead text-center text-light">
+  A showcase of <span>demo projects</span> I created to demonstrate my skills.
+</p>
+
+<h2 class="text-center mt-5 fw-bold text-light">
+  <span >My Projects</span>
+</h2>
+
+
+    <div class="row g-4">
+      <div class="col-md-4" *ngFor="let project of projects">
+        <div class="card h-100 shadow-sm project-card">
+          <img [src]="project.image" [alt]="project.title" class="card-img-top" />
+          <div class="card-body bg-light text-dark">
+            <h5 class="card-title fw-bold">{{ project.title }}</h5>
+            <p class="card-text">{{ project.description }}</p>
+          </div>
+          <div class="card-footer bg-light text-center">
+            <a [href]="project.link" target="_blank" class="btn btn-outline-primary btn-sm">View Project</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

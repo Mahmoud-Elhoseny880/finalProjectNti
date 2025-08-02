@@ -1,0 +1,11 @@
+.about-section {
+  min-height: 80vh; 
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+}
+.fff{
+
+    margin-top: 100px;
+}

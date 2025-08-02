@@ -1,0 +1,40 @@
+.contact-section {
+  background: linear-gradient(to bottom right, #212529, #343a40);
+}
+
+.contact-section h2 {
+  color: #0dcaf0;
+}
+
+.contact-section .form-control {
+  background-color: #f8f9fa;
+  border: none;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.contact-section .form-control:focus {
+  border: 2px solid #0dcaf0;
+  box-shadow: none;
+}
+
+.contact-section .btn-primary {
+  background-color: #0dcaf0;
+  border: none;
+  font-weight: bold;
+}
+
+.contact-section .btn-primary:hover {
+  background-color: #0bbdd9;
+}
+
+.social-icon {
+  font-size: 1.8rem;
+  color: #adb5bd;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icon:hover {
+  color: #0dcaf0;
+  transform: scale(1.2);
+}
